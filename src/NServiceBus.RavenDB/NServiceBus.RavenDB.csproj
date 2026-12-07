@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup Label="Public dependencies">
-    <PackageReference Include="NServiceBus" Version="10.2.10" />
+    <PackageReference Include="NServiceBus" Version="10.2.11" />
     <PackageReference Include="NuGet.Versioning" Version="7.9.0" AutomaticVersionRange="false" />
     <PackageReference Include="RavenDB.Client" Version="6.2.23" AutomaticVersionRange="false" />
   </ItemGroup>
